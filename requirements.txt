@@ -1,0 +1,6 @@
+numpy
+matplotlib
+pillow
+ultralytics==8.4.236
+huggingface_hub
+pytest
